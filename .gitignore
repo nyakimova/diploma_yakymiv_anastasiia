@@ -1,0 +1,17 @@
+# =====================
+# DATA
+# =====================
+data/raw/
+data/processed/
+
+# Big datasets
+*.csv
+*.zip
+*.parquet
+
+# Models (опційно)
+*.pkl
+
+# Python
+__pycache__/
+.venv/
